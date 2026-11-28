@@ -1,0 +1,38 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "ktl73_bib_mag:recipe_tools_chest_1_0_1"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "CSX",
+      "P  "
+    ],
+    "key": {
+      "C": {
+        "item": "minecraft:chest"
+      },
+      "S": {
+        "tag": "minecraft:sign"
+      },
+      "X": {
+        "tag": "minecraft:is_axe"
+      },
+      "P": {
+        "tag": "minecraft:planks"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:chest"
+      }
+    ],
+    "result": {
+      "item": "ktl73_bib_mag:coffre_outils_lvl1_single",
+      "count": 1
+    }
+  }
+}

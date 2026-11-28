@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "ktl73_bib_mag:coffre_distance_lvl5_storage",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/ktl73_bib_mag_storage"
+      },
+      "geometry": {
+        "default": "geometry.ktl73_bib_mag_storage"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

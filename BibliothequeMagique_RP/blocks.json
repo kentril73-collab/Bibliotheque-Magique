@@ -1,0 +1,421 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "ktl73_bib_mag:sorter_chest": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl1": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl2": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl3": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl4": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl5": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl1": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl2": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl3": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl4": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl5": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl1": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl2": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl3": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl4": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl5": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl1": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl2": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl3": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl4": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl5": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl1": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl2": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl3": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl4": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl5": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_split_source": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_split_result": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:cm_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:armor_chest_1": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:armor_chest_2": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:armor_chest_3": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:armor_chest_4": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:armor_chest_5": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:tools_chest_1": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:tools_chest_2": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:tools_chest_3": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:tools_chest_4": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:tools_chest_5": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:weapons_chest_1": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:weapons_chest_2": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:weapons_chest_3": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:weapons_chest_4": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:weapons_chest_5": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:ranged_chest_1": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:ranged_chest_2": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:ranged_chest_3": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:ranged_chest_4": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:ranged_chest_5": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:misc_chest_1": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:misc_chest_2": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:misc_chest_3": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:misc_chest_4": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:misc_chest_5": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:multi_chest": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl1_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl1_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl1_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl2_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl2_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl2_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl3_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl3_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl3_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl4_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl4_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl4_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl5_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl5_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_armure_lvl5_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl1_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl1_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl1_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl2_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl2_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl2_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl3_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl3_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl3_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl4_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl4_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl4_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl5_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl5_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_outils_lvl5_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl1_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl1_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl1_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl2_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl2_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl2_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl3_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl3_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl3_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl4_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl4_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl4_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl5_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl5_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_arme_lvl5_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl1_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl1_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl1_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl2_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl2_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl2_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl3_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl3_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl3_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl4_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl4_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl4_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl5_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl5_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_distance_lvl5_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl1_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl1_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl1_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl2_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl2_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl2_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl3_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl3_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl3_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl4_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl4_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl4_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl5_single": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl5_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_utilitaire_lvl5_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:cm_left": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:cm_right": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:coffre_receveur": {
+    "sound": "wood"
+  },
+  "ktl73_bib_mag:moniteur_enchantements": {
+    "sound": "stone"
+  },
+  "ktl73_bib_mag:moniteur_trieur": {
+    "sound": "stone"
+  },
+  "ktl73_bib_mag:moniteur_dispatcheur": {
+    "sound": "stone"
+  },
+  "ktl73_bib_mag:super_moniteur": {
+    "sound": "stone"
+  },
+  "ktl73_bib_mag:split_trigger": {
+    "sound": "stone"
+  }
+}

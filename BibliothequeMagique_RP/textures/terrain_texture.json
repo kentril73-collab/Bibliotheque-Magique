@@ -1,0 +1,185 @@
+{
+  "resource_pack_name": "ktl73_bib_mag",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "chest_armure_1": {
+      "textures": "textures/blocks/chest_armure_1"
+    },
+    "chest_armure_2": {
+      "textures": "textures/blocks/chest_armure_2"
+    },
+    "chest_armure_3": {
+      "textures": "textures/blocks/chest_armure_3"
+    },
+    "chest_armure_4": {
+      "textures": "textures/blocks/chest_armure_4"
+    },
+    "chest_armure_5": {
+      "textures": "textures/blocks/chest_armure_5"
+    },
+    "chest_tools_1": {
+      "textures": "textures/blocks/chest_tools_1"
+    },
+    "chest_tools_2": {
+      "textures": "textures/blocks/chest_tools_2"
+    },
+    "chest_tools_3": {
+      "textures": "textures/blocks/chest_tools_3"
+    },
+    "chest_tools_4": {
+      "textures": "textures/blocks/chest_tools_4"
+    },
+    "chest_tools_5": {
+      "textures": "textures/blocks/chest_tools_5"
+    },
+    "chest_arme_1": {
+      "textures": "textures/blocks/chest_arme_1"
+    },
+    "chest_arme_2": {
+      "textures": "textures/blocks/chest_arme_2"
+    },
+    "chest_arme_3": {
+      "textures": "textures/blocks/chest_arme_3"
+    },
+    "chest_arme_4": {
+      "textures": "textures/blocks/chest_arme_4"
+    },
+    "chest_arme_5": {
+      "textures": "textures/blocks/chest_arme_5"
+    },
+    "chest_ranged_1": {
+      "textures": "textures/blocks/chest_ranged_1"
+    },
+    "chest_ranged_2": {
+      "textures": "textures/blocks/chest_ranged_2"
+    },
+    "chest_ranged_3": {
+      "textures": "textures/blocks/chest_ranged_3"
+    },
+    "chest_ranged_4": {
+      "textures": "textures/blocks/chest_ranged_4"
+    },
+    "chest_ranged_5": {
+      "textures": "textures/blocks/chest_ranged_5"
+    },
+    "chest_misc_1": {
+      "textures": "textures/blocks/chest_misc_1"
+    },
+    "chest_misc_2": {
+      "textures": "textures/blocks/chest_misc_2"
+    },
+    "chest_misc_3": {
+      "textures": "textures/blocks/chest_misc_3"
+    },
+    "chest_misc_4": {
+      "textures": "textures/blocks/chest_misc_4"
+    },
+    "chest_misc_5": {
+      "textures": "textures/blocks/chest_misc_5"
+    },
+    "chest_trieur": {
+      "textures": "textures/blocks/chest_trieur"
+    },
+    "chest_in": {
+      "textures": "textures/blocks/chest_in"
+    },
+    "chest_out": {
+      "textures": "textures/blocks/chest_out"
+    },
+    "ktl73_bib_mag_armor_chest_1": {
+      "textures": "textures/blocks/ktl73_bib_mag_armor_chest_1"
+    },
+    "ktl73_bib_mag_armor_chest_2": {
+      "textures": "textures/blocks/ktl73_bib_mag_armor_chest_2"
+    },
+    "ktl73_bib_mag_armor_chest_3": {
+      "textures": "textures/blocks/ktl73_bib_mag_armor_chest_3"
+    },
+    "ktl73_bib_mag_armor_chest_4": {
+      "textures": "textures/blocks/ktl73_bib_mag_armor_chest_4"
+    },
+    "ktl73_bib_mag_armor_chest_5": {
+      "textures": "textures/blocks/ktl73_bib_mag_armor_chest_5"
+    },
+    "ktl73_bib_mag_tools_chest_1": {
+      "textures": "textures/blocks/ktl73_bib_mag_tools_chest_1"
+    },
+    "ktl73_bib_mag_tools_chest_2": {
+      "textures": "textures/blocks/ktl73_bib_mag_tools_chest_2"
+    },
+    "ktl73_bib_mag_tools_chest_3": {
+      "textures": "textures/blocks/ktl73_bib_mag_tools_chest_3"
+    },
+    "ktl73_bib_mag_tools_chest_4": {
+      "textures": "textures/blocks/ktl73_bib_mag_tools_chest_4"
+    },
+    "ktl73_bib_mag_tools_chest_5": {
+      "textures": "textures/blocks/ktl73_bib_mag_tools_chest_5"
+    },
+    "ktl73_bib_mag_weapons_chest_1": {
+      "textures": "textures/blocks/ktl73_bib_mag_weapons_chest_1"
+    },
+    "ktl73_bib_mag_weapons_chest_2": {
+      "textures": "textures/blocks/ktl73_bib_mag_weapons_chest_2"
+    },
+    "ktl73_bib_mag_weapons_chest_3": {
+      "textures": "textures/blocks/ktl73_bib_mag_weapons_chest_3"
+    },
+    "ktl73_bib_mag_weapons_chest_4": {
+      "textures": "textures/blocks/ktl73_bib_mag_weapons_chest_4"
+    },
+    "ktl73_bib_mag_weapons_chest_5": {
+      "textures": "textures/blocks/ktl73_bib_mag_weapons_chest_5"
+    },
+    "ktl73_bib_mag_ranged_chest_1": {
+      "textures": "textures/blocks/ktl73_bib_mag_ranged_chest_1"
+    },
+    "ktl73_bib_mag_ranged_chest_2": {
+      "textures": "textures/blocks/ktl73_bib_mag_ranged_chest_2"
+    },
+    "ktl73_bib_mag_ranged_chest_3": {
+      "textures": "textures/blocks/ktl73_bib_mag_ranged_chest_3"
+    },
+    "ktl73_bib_mag_ranged_chest_4": {
+      "textures": "textures/blocks/ktl73_bib_mag_ranged_chest_4"
+    },
+    "ktl73_bib_mag_ranged_chest_5": {
+      "textures": "textures/blocks/ktl73_bib_mag_ranged_chest_5"
+    },
+    "ktl73_bib_mag_misc_chest_1": {
+      "textures": "textures/blocks/ktl73_bib_mag_misc_chest_1"
+    },
+    "ktl73_bib_mag_misc_chest_2": {
+      "textures": "textures/blocks/ktl73_bib_mag_misc_chest_2"
+    },
+    "ktl73_bib_mag_misc_chest_3": {
+      "textures": "textures/blocks/ktl73_bib_mag_misc_chest_3"
+    },
+    "ktl73_bib_mag_misc_chest_4": {
+      "textures": "textures/blocks/ktl73_bib_mag_misc_chest_4"
+    },
+    "ktl73_bib_mag_misc_chest_5": {
+      "textures": "textures/blocks/ktl73_bib_mag_misc_chest_5"
+    },
+    "ktl73_bib_mag_receveur": {
+      "textures": "textures/blocks/receveur"
+    },
+    "ktl73_bib_mag_moniteur": {
+      "textures": "textures/blocks/moniteur"
+    },
+    "ktl73_bib_mag_moniteur_trieur": {
+      "textures": "textures/blocks/moniteur_trieur"
+    },
+    "ktl73_bib_mag_moniteur_dispatcheur": {
+      "textures": "textures/blocks/moniteur_dispatcheur"
+    },
+    "ktl73_bib_mag_super_moniteur": {
+      "textures": "textures/blocks/super_moniteur"
+    },
+    "ktl73_bib_mag_split_trigger": {
+      "textures": "textures/blocks/ktl73_bib_mag_split_trigger"
+    }
+  }
+}

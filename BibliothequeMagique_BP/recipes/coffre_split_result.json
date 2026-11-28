@@ -1,0 +1,39 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "ktl73_bib_mag:recipe_coffre_split_result"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "BBB",
+      "PCP",
+      "PXP"
+    ],
+    "key": {
+      "B": {
+        "item": "minecraft:book"
+      },
+      "P": {
+        "tag": "minecraft:planks"
+      },
+      "C": {
+        "item": "minecraft:chest"
+      },
+      "X": {
+        "item": "minecraft:hopper"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:chest"
+      }
+    ],
+    "result": {
+      "item": "ktl73_bib_mag:coffre_split_result",
+      "count": 1
+    }
+  }
+}

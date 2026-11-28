@@ -1,0 +1,49 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "ktl73_bib_mag:recipe_super_moniteur"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "ktl73_bib_mag:moniteur_trieur"
+      },
+      {
+        "item": "ktl73_bib_mag:moniteur_dispatcheur"
+      },
+      {
+        "item": "ktl73_bib_mag:moniteur_enchantements"
+      },
+      {
+        "item": "minecraft:quartz"
+      },
+      {
+        "item": "minecraft:diamond"
+      },
+      {
+        "item": "minecraft:amethyst_shard"
+      },
+      {
+        "item": "minecraft:amethyst_shard"
+      },
+      {
+        "item": "minecraft:redstone"
+      },
+      {
+        "item": "minecraft:redstone"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:chest"
+      }
+    ],
+    "result": {
+      "item": "ktl73_bib_mag:super_moniteur",
+      "count": 1
+    }
+  }
+}

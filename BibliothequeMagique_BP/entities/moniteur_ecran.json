@@ -1,0 +1,99 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "ktl73_bib_mag:moniteur_ecran",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "component_groups": {
+      "ktl73_bib_mag:zone_monitor": {
+        "minecraft:collision_box": {
+          "width": 1.0,
+          "height": 0.3
+        }
+      },
+      "ktl73_bib_mag:zone_super": {
+        "minecraft:collision_box": {
+          "width": 1.6,
+          "height": 0.95
+        }
+      },
+      "ktl73_bib_mag:untargetable": {
+        "minecraft:collision_box": {
+          "width": 0,
+          "height": 0
+        }
+      }
+    },
+    "events": {
+      "ktl73_bib_mag:zone_monitor": {
+        "remove": {
+          "component_groups": [
+            "ktl73_bib_mag:zone_super",
+            "ktl73_bib_mag:untargetable"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "ktl73_bib_mag:zone_monitor"
+          ]
+        }
+      },
+      "ktl73_bib_mag:zone_super": {
+        "remove": {
+          "component_groups": [
+            "ktl73_bib_mag:zone_monitor",
+            "ktl73_bib_mag:untargetable"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "ktl73_bib_mag:zone_super"
+          ]
+        }
+      },
+      "ktl73_bib_mag:untargetable": {
+        "remove": {
+          "component_groups": [
+            "ktl73_bib_mag:zone_monitor",
+            "ktl73_bib_mag:zone_super"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "ktl73_bib_mag:untargetable"
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "ktl73_bib_mag_screen"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0,
+        "height": 0
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:persistent": {}
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "ktl73_bib_mag:recipe_armor_chest_2_0_0"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "CSX",
+      "PP "
+    ],
+    "key": {
+      "C": {
+        "item": "minecraft:chest"
+      },
+      "S": {
+        "tag": "minecraft:sign"
+      },
+      "X": {
+        "tag": "minecraft:is_armor"
+      },
+      "P": {
+        "tag": "minecraft:planks"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:chest"
+      }
+    ],
+    "result": {
+      "item": "ktl73_bib_mag:coffre_armure_lvl2_single",
+      "count": 1
+    }
+  }
+}

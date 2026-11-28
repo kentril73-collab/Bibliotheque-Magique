@@ -1,0 +1,93 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "ktl73_bib_mag:misc_chest_5_storage",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "ktl73_bib_mag:targetable": {
+        "minecraft:collision_box": {
+          "width": 0.99,
+          "height": 0.99
+        }
+      },
+      "ktl73_bib_mag:untargetable": {
+        "minecraft:collision_box": {
+          "width": 0.1,
+          "height": 0.1
+        }
+      }
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": [
+            "ktl73_bib_mag:targetable"
+          ]
+        }
+      },
+      "ktl73_bib_mag:untargetable": {
+        "remove": {
+          "component_groups": [
+            "ktl73_bib_mag:targetable"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "ktl73_bib_mag:untargetable"
+          ]
+        }
+      },
+      "ktl73_bib_mag:targetable": {
+        "remove": {
+          "component_groups": [
+            "ktl73_bib_mag:untargetable",
+            "ktl73_bib_mag:targetable"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "ktl73_bib_mag:targetable"
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "ktl73_bib_mag_chest"
+        ]
+      },
+      "minecraft:health": {
+        "value": 1024,
+        "max": 1024
+      },
+      "minecraft:inventory": {
+        "inventory_size": 54,
+        "container_type": "container",
+        "private": false,
+        "restrict_to_owner": false
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:breathable": {
+        "breathes_solids": true,
+        "breathes_air": true,
+        "suffocate_time": 0
+      },
+      "minecraft:persistent": {}
+    }
+  }
+}
